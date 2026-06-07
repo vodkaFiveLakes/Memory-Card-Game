@@ -1,0 +1,27 @@
+Z:\Memory_Card_Game\Memory_Card_Game\obj\Debug\Memory_Card_Game.csproj.AssemblyReference.cache
+Z:\Memory_Card_Game\Memory_Card_Game\obj\Debug\Memory_Card_Game.Field_Four_on_Four.resources
+Z:\Memory_Card_Game\Memory_Card_Game\obj\Debug\Memory_Card_Game.Main_Menu.resources
+Z:\Memory_Card_Game\Memory_Card_Game\obj\Debug\Memory_Card_Game.Properties.Resources.resources
+Z:\Memory_Card_Game\Memory_Card_Game\obj\Debug\Memory_Card_Game.csproj.GenerateResource.cache
+Z:\Memory_Card_Game\Memory_Card_Game\obj\Debug\Memory_Card_Game.csproj.CoreCompileInputs.cache
+Z:\Memory_Card_Game\Memory_Card_Game\bin\Debug\Memory_Card_Game.exe.config
+Z:\Memory_Card_Game\Memory_Card_Game\bin\Debug\Memory_Card_Game.exe
+Z:\Memory_Card_Game\Memory_Card_Game\bin\Debug\Memory_Card_Game.pdb
+Z:\Memory_Card_Game\Memory_Card_Game\obj\Debug\Memory_Card_Game.exe
+Z:\Memory_Card_Game\Memory_Card_Game\obj\Debug\Memory_Card_Game.pdb
+Z:\Memory_Card_Game\Memory_Card_Game\obj\Debug\Memory_Card_Game.exe.config
+Z:\Memory_Card_Game\Memory_Card_Game\obj\Debug\Memory_Card_Game.Field_Six_on_Six.resources
+Z:\Memory_Card_Game\Memory_Card_Game\obj\Debug\Memory_Card_Game.Field_Ten_on_Ten.resources
+E:\Внедрение КС\Рабочая практика\Долги\Memory_Card_Game\Memory_Card_Game\bin\Debug\Memory_Card_Game.exe.config
+E:\Внедрение КС\Рабочая практика\Долги\Memory_Card_Game\Memory_Card_Game\bin\Debug\Memory_Card_Game.exe
+E:\Внедрение КС\Рабочая практика\Долги\Memory_Card_Game\Memory_Card_Game\bin\Debug\Memory_Card_Game.pdb
+E:\Внедрение КС\Рабочая практика\Долги\Memory_Card_Game\Memory_Card_Game\obj\Debug\Memory_Card_Game.csproj.AssemblyReference.cache
+E:\Внедрение КС\Рабочая практика\Долги\Memory_Card_Game\Memory_Card_Game\obj\Debug\Memory_Card_Game.Field_Four_on_Four.resources
+E:\Внедрение КС\Рабочая практика\Долги\Memory_Card_Game\Memory_Card_Game\obj\Debug\Memory_Card_Game.Field_Six_on_Six.resources
+E:\Внедрение КС\Рабочая практика\Долги\Memory_Card_Game\Memory_Card_Game\obj\Debug\Memory_Card_Game.Field_Ten_on_Ten.resources
+E:\Внедрение КС\Рабочая практика\Долги\Memory_Card_Game\Memory_Card_Game\obj\Debug\Memory_Card_Game.Main_Menu.resources
+E:\Внедрение КС\Рабочая практика\Долги\Memory_Card_Game\Memory_Card_Game\obj\Debug\Memory_Card_Game.Properties.Resources.resources
+E:\Внедрение КС\Рабочая практика\Долги\Memory_Card_Game\Memory_Card_Game\obj\Debug\Memory_Card_Game.csproj.GenerateResource.cache
+E:\Внедрение КС\Рабочая практика\Долги\Memory_Card_Game\Memory_Card_Game\obj\Debug\Memory_Card_Game.csproj.CoreCompileInputs.cache
+E:\Внедрение КС\Рабочая практика\Долги\Memory_Card_Game\Memory_Card_Game\obj\Debug\Memory_Card_Game.exe
+E:\Внедрение КС\Рабочая практика\Долги\Memory_Card_Game\Memory_Card_Game\obj\Debug\Memory_Card_Game.pdb
